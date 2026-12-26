@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>35 standalone libraries and 1 terminal editor for the <a href="https://github.com/anomalyco/blood">Blood</a> programming language.</strong><br>
-  Extracted into independent MIT-licensed packages while building <a href="https://github.com/msalexms/ams-term-blood-releases">ams-term (Blood)</a>.
+  Extracted into independent MIT-licensed packages while building <a href="https://github.com/msalexms/ams-term-blood">ams-term (Blood)</a>.
 </p>
 
 <p align="center">
@@ -138,7 +138,7 @@ Packages that interact with the OS declare their required capabilities (`caps: [
 
 ## Built With These Libraries
 
-These packages were extracted while porting [ams-term](https://github.com/msalexms/ams-term) (originally written in Rust) to Blood as **[ams-term (Blood)](https://github.com/msalexms/ams-term-blood-releases)** — a native terminal, SSH/SFTP manager, log viewer, editor, and MCP workspace for Windows and Linux.
+These packages were extracted while porting [ams-term](https://github.com/msalexms/ams-term) (originally written in Rust) to Blood as **[ams-term (Blood)](https://github.com/msalexms/ams-term-blood)** — a native terminal, SSH/SFTP manager, log viewer, editor, and MCP workspace for Windows and Linux.
 
 ## License
 
