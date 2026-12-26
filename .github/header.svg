@@ -41,7 +41,7 @@
 
     <!-- Masthead row -->
     <text x="64" y="47" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#9e9b95">MSALEXMS // CATALOG</text>
-    <text x="774" y="47" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#9e9b95">BLOOD 0.0.19 · 36 PACKAGES · MIT</text>
+    <text x="774" y="47" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#9e9b95">BLOOD 0.0.23 · 36 PACKAGES · MIT</text>
     <line x1="64" y1="60" x2="774" y2="60" stroke="#2a2826" stroke-width="1"/>
     <rect x="64" y="58.5" width="168" height="3.2" fill="#dc1f3a" filter="url(#bs-stamp-ink-2)"/>
 

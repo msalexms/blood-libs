@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img alt="Blood 0.0.19" src="https://img.shields.io/badge/Blood-0.0.19-dc1f3a">
+  <img alt="Blood 0.0.23, 0.0.19" src="https://img.shields.io/badge/Blood-0.0.23%20%7C%200.0.19-dc1f3a">
   <img alt="Packages: 36" src="https://img.shields.io/badge/packages-36-dc1f3a">
   <img alt="Platforms: Windows | Linux" src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-grey">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-grey"></a>
@@ -28,7 +28,7 @@
 ---
 
 > [!NOTE]
-> These packages target **Blood 0.0.19**, which is pre-alpha — expect APIs to evolve alongside the language. Neither [`blood-ssh`](https://github.com/msalexms/blood-ssh) nor the cryptography in Blood's standard library has been audited yet, so exercise caution before relying on them for critical servers.
+> Every package has a release for **Blood 0.0.23** (the latest one) and another for **Blood 0.0.19**; the title of each release says which. Blood is pre-alpha — expect APIs to evolve alongside the language. Neither [`blood-ssh`](https://github.com/msalexms/blood-ssh) nor the cryptography in Blood's standard library has been audited yet, so exercise caution before relying on them for critical servers.
 
 ## Design Principles
 
@@ -120,11 +120,11 @@
 
 ## Quick Start
 
-Add any package to your `package.blood` (pinning the latest release tag):
+Add any package to your `package.blood` (pinning the latest release tag, or with Blood 0.0.19 the one titled for it):
 
 ```blood
 deps: [
-    Dep { name: "highlight", source: .Git { url: "https://github.com/msalexms/blood-highlight", tag: "v0.1.1" } }
+    Dep { name: "highlight", source: .Git { url: "https://github.com/msalexms/blood-highlight", tag: "v0.1.2" } }
 ]
 ```
 
