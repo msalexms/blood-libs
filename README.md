@@ -66,12 +66,12 @@
 
 ## Desktop, Windows & UI
 
-*Filling native desktop integration gaps around Blood's `ui` toolkit — usable in any GUI app.*
+*Native desktop integration beyond what Blood's `ui` toolkit offers — usable in any GUI app. Each README says what `ui` already does by itself since 0.0.26.*
 
 | Package | Description | Platforms | Design |
 | :--- | :--- | :--- | :--- |
 | [blood-frameless](https://github.com/msalexms/blood-frameless) | Removes the system title bar for custom-drawn chrome while keeping shadows, resize edges, window snapping, double-click maximize, and native animations. | Windows, Linux (X11) | Win32 / XCB FFI |
-| [blood-clicks](https://github.com/msalexms/blood-clicks) | Captures right, middle, and side mouse clicks (with Shift/Ctrl modifiers) on windows whose toolkit only reports left clicks. | Windows, Linux (X11) | Win32 / XCB FFI |
+| [blood-clicks](https://github.com/msalexms/blood-clicks) | Captures right, middle, and side mouse clicks (with Shift/Ctrl modifiers) on windows whose toolkit doesn't report them all (Blood's `ui` leaves out the side ones). | Windows, Linux (X11) | Win32 / XCB FFI |
 | [blood-frost](https://github.com/msalexms/blood-frost) | Windows 11 DWM backdrop effects behind translucent windows: Acrylic, Mica, dark/light mode, and rounded corners at zero idle CPU cost. | Windows 11 | Win32 DWM FFI |
 | [blood-filedrop](https://github.com/msalexms/blood-filedrop) | Receives file and folder drag-and-drop events from Windows Explorer on any `HWND` with exact drop coordinates (no-op on other OSes). | Windows | Win32 FFI |
 | [blood-icons](https://github.com/msalexms/blood-icons) | 43 vector icons in two styles (`Signal` &amp; `Soft`) plus filename matching for 18 file types; outputs 24×24 geometry/points for custom painters or SVG strings. | Linux, Windows | Pure Blood · sans-IO |
@@ -134,7 +134,7 @@ Then run:
 blood pkg lock
 ```
 
-Packages that interact with the OS declare their required capabilities (`caps: [...]`) and/or `allow_ffi: true` (plus `allow_callbacks: [...]` where applicable). Windows COM packages (`blood-mediaplay`, `blood-winpdf`) also require providing their system layer inside `std.Unsafe`. Check each repository's README for exact `Dep` snippets and examples.
+Packages that interact with the OS declare their required capabilities (`caps: [...]`) and/or `allow_ffi: true` (plus `allow_callbacks: [...]` where applicable). Windows COM packages (`blood-mediaplay`, `blood-winpdf`) call through pointers, which Blood only allows to packages of your own workspace: they can't be `.Git` dependencies, so clone them beside your program and provide their system layer inside `std.Unsafe`. Check each repository's README for exact `Dep` snippets and examples.
 
 ## Built With These Libraries
 
